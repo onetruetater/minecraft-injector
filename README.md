@@ -1,6 +1,6 @@
-# Minecraft C++ Injector
+# Minecraft Injector
 
-Standalone Windows x64 injector for native C++ DLLs (not for Java `.jar` mods like Fabric, Forge, or NeoForge). This folder contains the injector only; it does not include a Minecraft client DLL.
+Standalone Windows x64 injector for native C++ DLLs (not for Java `.jar` mods like Fabric, Forge, or NeoForge). This repository contains the injector only; it does not include a Minecraft client DLL.
 
 ## Build
 
@@ -16,7 +16,7 @@ The executable is written to `build/release/injector.exe`.
 
 ## Use
 
-Place your own DLL beside `injector.exe` and name it `hvhclient.dll`, or pass its path as the first argument. The injector searches for the process owning a visible Minecraft window. If it cannot find one, it tries `javaw.exe`, then `java.exe`.
+Pass the path to your own DLL as the first argument. The DLL can have any name; the injector has no default DLL name. It searches for the process owning a visible Minecraft window. If it cannot find one, it tries `javaw.exe`, then `java.exe`.
 
 ```powershell
 .\injector.exe .\your-client.dll
